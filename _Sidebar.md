@@ -2,6 +2,8 @@
 * [多窗口生命周期](https://github.com/venshine/MultiWindow/wiki#%E5%A4%9A%E7%AA%97%E5%8F%A3%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
 * [针对多窗口模式配置应用](https://github.com/venshine/MultiWindow/wiki#%E9%92%88%E5%AF%B9%E5%A4%9A%E7%AA%97%E5%8F%A3%E6%A8%A1%E5%BC%8F%E9%85%8D%E7%BD%AE%E5%BA%94%E7%94%A8)
 * [在多窗口模式中运行应用](https://github.com/venshine/MultiWindow/wiki#%E5%9C%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E6%A8%A1%E5%BC%8F%E4%B8%AD%E8%BF%90%E8%A1%8C%E5%BA%94%E7%94%A8)
+    * [多窗口模式中被禁用的功能](https://github.com/venshine/MultiWindow/wiki#%E5%A4%9A%E7%AA%97%E5%8F%A3%E6%A8%A1%E5%BC%8F%E4%B8%AD%E8%A2%AB%E7%A6%81%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD)
+    * [多窗口变更通知和查询](https://github.com/venshine/MultiWindow/wiki#%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%8F%98%E6%9B%B4%E9%80%9A%E7%9F%A5%E5%92%8C%E6%9F%A5%E8%AF%A2)
 * [在多窗口模式中启动新 Activity](https://github.com/venshine/MultiWindow/wiki#%E5%9C%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E6%A8%A1%E5%BC%8F%E4%B8%AD%E5%90%AF%E5%8A%A8%E6%96%B0-activity)
 * [支持拖放](https://github.com/venshine/MultiWindow/wiki#%E6%94%AF%E6%8C%81%E6%8B%96%E6%94%BE)
 * [如果已禁用多窗口支持](https://github.com/venshine/MultiWindow/wiki#%E5%A6%82%E6%9E%9C%E5%B7%B2%E7%A6%81%E7%94%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E6%94%AF%E6%8C%81)

@@ -6,7 +6,7 @@ Android N 添加了对同时显示多个应用窗口的支持。 在手持设备
 
 Android N 允许多个应用同时共享屏幕。例如，用户可以分屏显示应用，在左边查看网页，同时在右边写邮件。
 
-![两个应用在分屏模式中左右并排显示](image/mw-splitscreen.png)
+![两个应用在分屏模式中左右并排显示](https://raw.githubusercontent.com/venshine/MultiWindow/master/image/mw-splitscreen.png)
 
 用户可以通过以下方式切换到多窗口模式：
 * 若用户打开 [Overview 屏幕](https://developer.android.com/guide/components/recents.html)并长按 Activity 标题，则可以拖动该 Activity 至屏幕突出显示的区域，使 Activity 进入多窗口模式。

@@ -55,7 +55,6 @@ android:defaultHeight       // 以自由形状模式启动时 Activity 的默认
 android:gravity     // 以自由形状模式启动时 Activity 的初始位置。请参阅 Gravity 参考资料，了解合适的值设置。
 
 android:minHeight、android:minWidth      // 分屏和自由形状模式中 Activity 的最小高度和最小宽度。 如果用户在分屏模式中移动分界线，使 Activity 尺寸低于指定的最小值，系统会将 Activity 裁剪为用户请求的尺寸。
-
 ```
 
 例如，以下节点显示了如何指定 Activity 在自由形状模式中显示时 Activity 的默认大小、位置和最小尺寸：
@@ -118,7 +117,6 @@ View.cancelDragAndDrop()    // 取消当前正在进行的拖动操作。只能�
 View.updateDragShadow()     // 替换当前正在进行的拖动操作的拖动阴影。只能由发起拖动操作的应用调用。
 
 Activity.requestDropPermissions()       // 请求使用 DragEvent 中包含的 ClipData 传递的内容 URI 的权限。
-
 ```
 
 ## 如果已禁用多窗口支持

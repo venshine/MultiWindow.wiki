@@ -89,8 +89,6 @@ Activity 类中添加了以下新方法，以支持多窗口显示。
 Activity.isInMultiWindowMode()      // 调用该方法以确认 Activity 是否处于多窗口模式。
 
 Activity.onMultiWindowModeChanged()     // Activity 进入或退出多窗口模式时系统将调用此方法。 在 Activity 进入多窗口模式时，系统向该方法传递 true 值，在退出多窗口模式时，则传递 false 值。
-
-
 ```
 
 每个方法还有 Fragment 版本，例如 Fragment.isInMultiWindowMode()。
